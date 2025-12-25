@@ -1,0 +1,153 @@
+[2025-12-12 16:54:01] Loaded YOLO model from models\best.pt
+[2025-12-12 16:54:01] YOLO loaded: True; PPO present: True
+[2025-12-12 16:54:01] FullAutoAgent started.
+[2025-12-12 16:54:01] PPO feedback count = 7; threshold = 5
+[2025-12-12 16:54:01] Triggering PPO retrain (auto)
+[2025-12-12 16:54:01] Starting PPO retrain subprocess: python rl_train.py --data autofeedback --steps 200000 --save rl_agent.zip --checkpoint-dir checkpoints --checkpoint-freq 20000
+[2025-12-12 16:54:01] PPO retrain failed: Command '['python', 'rl_train.py', '--data', 'autofeedback', '--steps', '200000', '--save', 'rl_agent.zip', '--checkpoint-dir', 'checkpoints', '--checkpoint-freq', '20000']' returned non-zero exit status 1.
+[2025-12-12 16:54:01] PPO retrain failed or did not complete.
+[2025-12-12 16:54:01] Autofeedback labels count = 6; threshold = 20
+[2025-12-12 16:54:06] PPO feedback count = 7; threshold = 5
+[2025-12-12 16:54:06] Triggering PPO retrain (auto)
+[2025-12-12 16:54:06] Starting PPO retrain subprocess: python rl_train.py --data autofeedback --steps 200000 --save rl_agent.zip --checkpoint-dir checkpoints --checkpoint-freq 20000
+[2025-12-12 16:54:06] PPO retrain failed: Command '['python', 'rl_train.py', '--data', 'autofeedback', '--steps', '200000', '--save', 'rl_agent.zip', '--checkpoint-dir', 'checkpoints', '--checkpoint-freq', '20000']' returned non-zero exit status 1.
+[2025-12-12 16:54:06] PPO retrain failed or did not complete.
+[2025-12-12 16:54:06] Autofeedback labels count = 6; threshold = 20
+[2025-12-12 16:54:11] PPO feedback count = 7; threshold = 5
+[2025-12-12 16:54:11] Triggering PPO retrain (auto)
+[2025-12-12 16:54:11] Starting PPO retrain subprocess: python rl_train.py --data autofeedback --steps 200000 --save rl_agent.zip --checkpoint-dir checkpoints --checkpoint-freq 20000
+[2025-12-12 16:54:12] PPO retrain failed: Command '['python', 'rl_train.py', '--data', 'autofeedback', '--steps', '200000', '--save', 'rl_agent.zip', '--checkpoint-dir', 'checkpoints', '--checkpoint-freq', '20000']' returned non-zero exit status 1.
+[2025-12-12 16:54:12] PPO retrain failed or did not complete.
+[2025-12-12 16:54:12] Autofeedback labels count = 6; threshold = 20
+[2025-12-12 16:54:17] PPO feedback count = 7; threshold = 5
+[2025-12-12 16:54:17] Triggering PPO retrain (auto)
+[2025-12-12 16:54:17] Starting PPO retrain subprocess: python rl_train.py --data autofeedback --steps 200000 --save rl_agent.zip --checkpoint-dir checkpoints --checkpoint-freq 20000
+[2025-12-12 16:54:17] PPO retrain failed: Command '['python', 'rl_train.py', '--data', 'autofeedback', '--steps', '200000', '--save', 'rl_agent.zip', '--checkpoint-dir', 'checkpoints', '--checkpoint-freq', '20000']' returned non-zero exit status 1.
+[2025-12-12 16:54:17] PPO retrain failed or did not complete.
+[2025-12-12 16:54:17] Autofeedback labels count = 6; threshold = 20
+[2025-12-12 16:54:22] PPO feedback count = 7; threshold = 5
+[2025-12-12 16:54:22] Triggering PPO retrain (auto)
+[2025-12-12 16:54:22] Starting PPO retrain subprocess: python rl_train.py --data autofeedback --steps 200000 --save rl_agent.zip --checkpoint-dir checkpoints --checkpoint-freq 20000
+[2025-12-12 16:54:22] PPO retrain failed: Command '['python', 'rl_train.py', '--data', 'autofeedback', '--steps', '200000', '--save', 'rl_agent.zip', '--checkpoint-dir', 'checkpoints', '--checkpoint-freq', '20000']' returned non-zero exit status 1.
+[2025-12-12 16:54:22] PPO retrain failed or did not complete.
+[2025-12-12 16:54:22] Autofeedback labels count = 6; threshold = 20
+[2025-12-12 16:54:27] PPO feedback count = 7; threshold = 5
+[2025-12-12 16:54:27] Triggering PPO retrain (auto)
+[2025-12-12 16:54:27] Starting PPO retrain subprocess: python rl_train.py --data autofeedback --steps 200000 --save rl_agent.zip --checkpoint-dir checkpoints --checkpoint-freq 20000
+[2025-12-12 16:54:27] PPO retrain failed: Command '['python', 'rl_train.py', '--data', 'autofeedback', '--steps', '200000', '--save', 'rl_agent.zip', '--checkpoint-dir', 'checkpoints', '--checkpoint-freq', '20000']' returned non-zero exit status 1.
+[2025-12-12 16:54:27] PPO retrain failed or did not complete.
+[2025-12-12 16:54:27] Autofeedback labels count = 6; threshold = 20
+[2025-12-12 16:54:32] PPO feedback count = 7; threshold = 5
+[2025-12-12 16:54:32] Triggering PPO retrain (auto)
+[2025-12-12 16:54:32] Starting PPO retrain subprocess: python rl_train.py --data autofeedback --steps 200000 --save rl_agent.zip --checkpoint-dir checkpoints --checkpoint-freq 20000
+[2025-12-12 16:54:32] PPO retrain failed: Command '['python', 'rl_train.py', '--data', 'autofeedback', '--steps', '200000', '--save', 'rl_agent.zip', '--checkpoint-dir', 'checkpoints', '--checkpoint-freq', '20000']' returned non-zero exit status 1.
+[2025-12-12 16:54:32] PPO retrain failed or did not complete.
+[2025-12-12 16:54:32] Autofeedback labels count = 6; threshold = 20
+[2025-12-12 16:54:37] PPO feedback count = 7; threshold = 5
+[2025-12-12 16:54:37] Triggering PPO retrain (auto)
+[2025-12-12 16:54:37] Starting PPO retrain subprocess: python rl_train.py --data autofeedback --steps 200000 --save rl_agent.zip --checkpoint-dir checkpoints --checkpoint-freq 20000
+[2025-12-12 16:54:38] PPO retrain failed: Command '['python', 'rl_train.py', '--data', 'autofeedback', '--steps', '200000', '--save', 'rl_agent.zip', '--checkpoint-dir', 'checkpoints', '--checkpoint-freq', '20000']' returned non-zero exit status 1.
+[2025-12-12 16:54:38] PPO retrain failed or did not complete.
+[2025-12-12 16:54:38] Autofeedback labels count = 6; threshold = 20
+[2025-12-12 16:54:43] PPO feedback count = 7; threshold = 5
+[2025-12-12 16:54:43] Triggering PPO retrain (auto)
+[2025-12-12 16:54:43] Starting PPO retrain subprocess: python rl_train.py --data autofeedback --steps 200000 --save rl_agent.zip --checkpoint-dir checkpoints --checkpoint-freq 20000
+[2025-12-12 16:54:43] PPO retrain failed: Command '['python', 'rl_train.py', '--data', 'autofeedback', '--steps', '200000', '--save', 'rl_agent.zip', '--checkpoint-dir', 'checkpoints', '--checkpoint-freq', '20000']' returned non-zero exit status 1.
+[2025-12-12 16:54:43] PPO retrain failed or did not complete.
+[2025-12-12 16:54:43] Autofeedback labels count = 6; threshold = 20
+[2025-12-12 16:54:48] PPO feedback count = 7; threshold = 5
+[2025-12-12 16:54:48] Triggering PPO retrain (auto)
+[2025-12-12 16:54:48] Starting PPO retrain subprocess: python rl_train.py --data autofeedback --steps 200000 --save rl_agent.zip --checkpoint-dir checkpoints --checkpoint-freq 20000
+[2025-12-12 16:54:48] PPO retrain failed: Command '['python', 'rl_train.py', '--data', 'autofeedback', '--steps', '200000', '--save', 'rl_agent.zip', '--checkpoint-dir', 'checkpoints', '--checkpoint-freq', '20000']' returned non-zero exit status 1.
+[2025-12-12 16:54:48] PPO retrain failed or did not complete.
+[2025-12-12 16:54:48] Autofeedback labels count = 6; threshold = 20
+[2025-12-12 16:54:53] PPO feedback count = 7; threshold = 5
+[2025-12-12 16:54:53] Triggering PPO retrain (auto)
+[2025-12-12 16:54:53] Starting PPO retrain subprocess: python rl_train.py --data autofeedback --steps 200000 --save rl_agent.zip --checkpoint-dir checkpoints --checkpoint-freq 20000
+[2025-12-12 16:54:54] PPO retrain failed: Command '['python', 'rl_train.py', '--data', 'autofeedback', '--steps', '200000', '--save', 'rl_agent.zip', '--checkpoint-dir', 'checkpoints', '--checkpoint-freq', '20000']' returned non-zero exit status 1.
+[2025-12-12 16:54:54] PPO retrain failed or did not complete.
+[2025-12-12 16:54:54] Autofeedback labels count = 6; threshold = 20
+[2025-12-12 16:54:59] PPO feedback count = 7; threshold = 5
+[2025-12-12 16:54:59] Triggering PPO retrain (auto)
+[2025-12-12 16:54:59] Starting PPO retrain subprocess: python rl_train.py --data autofeedback --steps 200000 --save rl_agent.zip --checkpoint-dir checkpoints --checkpoint-freq 20000
+[2025-12-12 16:54:59] PPO retrain failed: Command '['python', 'rl_train.py', '--data', 'autofeedback', '--steps', '200000', '--save', 'rl_agent.zip', '--checkpoint-dir', 'checkpoints', '--checkpoint-freq', '20000']' returned non-zero exit status 1.
+[2025-12-12 16:54:59] PPO retrain failed or did not complete.
+[2025-12-12 16:54:59] Autofeedback labels count = 6; threshold = 20
+[2025-12-12 16:55:04] PPO feedback count = 7; threshold = 5
+[2025-12-12 16:55:04] Triggering PPO retrain (auto)
+[2025-12-12 16:55:04] Starting PPO retrain subprocess: python rl_train.py --data autofeedback --steps 200000 --save rl_agent.zip --checkpoint-dir checkpoints --checkpoint-freq 20000
+[2025-12-12 16:55:04] PPO retrain failed: Command '['python', 'rl_train.py', '--data', 'autofeedback', '--steps', '200000', '--save', 'rl_agent.zip', '--checkpoint-dir', 'checkpoints', '--checkpoint-freq', '20000']' returned non-zero exit status 1.
+[2025-12-12 16:55:04] PPO retrain failed or did not complete.
+[2025-12-12 16:55:04] Autofeedback labels count = 6; threshold = 20
+[2025-12-12 16:55:09] PPO feedback count = 7; threshold = 5
+[2025-12-12 16:55:09] Triggering PPO retrain (auto)
+[2025-12-12 16:55:09] Starting PPO retrain subprocess: python rl_train.py --data autofeedback --steps 200000 --save rl_agent.zip --checkpoint-dir checkpoints --checkpoint-freq 20000
+[2025-12-12 16:55:09] PPO retrain failed: Command '['python', 'rl_train.py', '--data', 'autofeedback', '--steps', '200000', '--save', 'rl_agent.zip', '--checkpoint-dir', 'checkpoints', '--checkpoint-freq', '20000']' returned non-zero exit status 1.
+[2025-12-12 16:55:09] PPO retrain failed or did not complete.
+[2025-12-12 16:55:09] Autofeedback labels count = 6; threshold = 20
+[2025-12-12 16:55:14] PPO feedback count = 7; threshold = 5
+[2025-12-12 16:55:14] Triggering PPO retrain (auto)
+[2025-12-12 16:55:14] Starting PPO retrain subprocess: python rl_train.py --data autofeedback --steps 200000 --save rl_agent.zip --checkpoint-dir checkpoints --checkpoint-freq 20000
+[2025-12-12 16:55:14] PPO retrain failed: Command '['python', 'rl_train.py', '--data', 'autofeedback', '--steps', '200000', '--save', 'rl_agent.zip', '--checkpoint-dir', 'checkpoints', '--checkpoint-freq', '20000']' returned non-zero exit status 1.
+[2025-12-12 16:55:14] PPO retrain failed or did not complete.
+[2025-12-12 16:55:14] Autofeedback labels count = 6; threshold = 20
+[2025-12-12 16:55:19] PPO feedback count = 7; threshold = 5
+[2025-12-12 16:55:19] Triggering PPO retrain (auto)
+[2025-12-12 16:55:19] Starting PPO retrain subprocess: python rl_train.py --data autofeedback --steps 200000 --save rl_agent.zip --checkpoint-dir checkpoints --checkpoint-freq 20000
+[2025-12-12 16:55:19] PPO retrain failed: Command '['python', 'rl_train.py', '--data', 'autofeedback', '--steps', '200000', '--save', 'rl_agent.zip', '--checkpoint-dir', 'checkpoints', '--checkpoint-freq', '20000']' returned non-zero exit status 1.
+[2025-12-12 16:55:19] PPO retrain failed or did not complete.
+[2025-12-12 16:55:19] Autofeedback labels count = 6; threshold = 20
+[2025-12-12 16:55:24] PPO feedback count = 7; threshold = 5
+[2025-12-12 16:55:24] Triggering PPO retrain (auto)
+[2025-12-12 16:55:24] Starting PPO retrain subprocess: python rl_train.py --data autofeedback --steps 200000 --save rl_agent.zip --checkpoint-dir checkpoints --checkpoint-freq 20000
+[2025-12-12 16:55:25] PPO retrain failed: Command '['python', 'rl_train.py', '--data', 'autofeedback', '--steps', '200000', '--save', 'rl_agent.zip', '--checkpoint-dir', 'checkpoints', '--checkpoint-freq', '20000']' returned non-zero exit status 1.
+[2025-12-12 16:55:25] PPO retrain failed or did not complete.
+[2025-12-12 16:55:25] Autofeedback labels count = 6; threshold = 20
+[2025-12-12 16:55:30] PPO feedback count = 7; threshold = 5
+[2025-12-12 16:55:30] Triggering PPO retrain (auto)
+[2025-12-12 16:55:30] Starting PPO retrain subprocess: python rl_train.py --data autofeedback --steps 200000 --save rl_agent.zip --checkpoint-dir checkpoints --checkpoint-freq 20000
+[2025-12-12 16:55:30] PPO retrain failed: Command '['python', 'rl_train.py', '--data', 'autofeedback', '--steps', '200000', '--save', 'rl_agent.zip', '--checkpoint-dir', 'checkpoints', '--checkpoint-freq', '20000']' returned non-zero exit status 1.
+[2025-12-12 16:55:30] PPO retrain failed or did not complete.
+[2025-12-12 16:55:30] Autofeedback labels count = 6; threshold = 20
+[2025-12-12 16:55:35] PPO feedback count = 7; threshold = 5
+[2025-12-12 16:55:35] Triggering PPO retrain (auto)
+[2025-12-12 16:55:35] Starting PPO retrain subprocess: python rl_train.py --data autofeedback --steps 200000 --save rl_agent.zip --checkpoint-dir checkpoints --checkpoint-freq 20000
+[2025-12-12 16:55:35] PPO retrain failed: Command '['python', 'rl_train.py', '--data', 'autofeedback', '--steps', '200000', '--save', 'rl_agent.zip', '--checkpoint-dir', 'checkpoints', '--checkpoint-freq', '20000']' returned non-zero exit status 1.
+[2025-12-12 16:55:35] PPO retrain failed or did not complete.
+[2025-12-12 16:55:35] Autofeedback labels count = 6; threshold = 20
+[2025-12-12 16:55:40] PPO feedback count = 7; threshold = 5
+[2025-12-12 16:55:40] Triggering PPO retrain (auto)
+[2025-12-12 16:55:40] Starting PPO retrain subprocess: python rl_train.py --data autofeedback --steps 200000 --save rl_agent.zip --checkpoint-dir checkpoints --checkpoint-freq 20000
+[2025-12-12 16:55:40] PPO retrain failed: Command '['python', 'rl_train.py', '--data', 'autofeedback', '--steps', '200000', '--save', 'rl_agent.zip', '--checkpoint-dir', 'checkpoints', '--checkpoint-freq', '20000']' returned non-zero exit status 1.
+[2025-12-12 16:55:40] PPO retrain failed or did not complete.
+[2025-12-12 16:55:40] Autofeedback labels count = 6; threshold = 20
+[2025-12-12 16:55:45] PPO feedback count = 7; threshold = 5
+[2025-12-12 16:55:45] Triggering PPO retrain (auto)
+[2025-12-12 16:55:45] Starting PPO retrain subprocess: python rl_train.py --data autofeedback --steps 200000 --save rl_agent.zip --checkpoint-dir checkpoints --checkpoint-freq 20000
+[2025-12-12 16:55:45] PPO retrain failed: Command '['python', 'rl_train.py', '--data', 'autofeedback', '--steps', '200000', '--save', 'rl_agent.zip', '--checkpoint-dir', 'checkpoints', '--checkpoint-freq', '20000']' returned non-zero exit status 1.
+[2025-12-12 16:55:45] PPO retrain failed or did not complete.
+[2025-12-12 16:55:45] Autofeedback labels count = 6; threshold = 20
+[2025-12-12 16:55:50] PPO feedback count = 7; threshold = 5
+[2025-12-12 16:55:50] Triggering PPO retrain (auto)
+[2025-12-12 16:55:50] Starting PPO retrain subprocess: python rl_train.py --data autofeedback --steps 200000 --save rl_agent.zip --checkpoint-dir checkpoints --checkpoint-freq 20000
+[2025-12-12 16:55:50] PPO retrain failed: Command '['python', 'rl_train.py', '--data', 'autofeedback', '--steps', '200000', '--save', 'rl_agent.zip', '--checkpoint-dir', 'checkpoints', '--checkpoint-freq', '20000']' returned non-zero exit status 1.
+[2025-12-12 16:55:50] PPO retrain failed or did not complete.
+[2025-12-12 16:55:50] Autofeedback labels count = 6; threshold = 20
+[2025-12-12 16:55:55] PPO feedback count = 7; threshold = 5
+[2025-12-12 16:55:55] Triggering PPO retrain (auto)
+[2025-12-12 16:55:55] Starting PPO retrain subprocess: python rl_train.py --data autofeedback --steps 200000 --save rl_agent.zip --checkpoint-dir checkpoints --checkpoint-freq 20000
+[2025-12-12 16:55:55] PPO retrain failed: Command '['python', 'rl_train.py', '--data', 'autofeedback', '--steps', '200000', '--save', 'rl_agent.zip', '--checkpoint-dir', 'checkpoints', '--checkpoint-freq', '20000']' returned non-zero exit status 1.
+[2025-12-12 16:55:55] PPO retrain failed or did not complete.
+[2025-12-12 16:55:55] Autofeedback labels count = 6; threshold = 20
+[2025-12-12 16:56:00] PPO feedback count = 7; threshold = 5
+[2025-12-12 16:56:00] Triggering PPO retrain (auto)
+[2025-12-12 16:56:00] Starting PPO retrain subprocess: python rl_train.py --data autofeedback --steps 200000 --save rl_agent.zip --checkpoint-dir checkpoints --checkpoint-freq 20000
+[2025-12-12 16:56:00] PPO retrain failed: Command '['python', 'rl_train.py', '--data', 'autofeedback', '--steps', '200000', '--save', 'rl_agent.zip', '--checkpoint-dir', 'checkpoints', '--checkpoint-freq', '20000']' returned non-zero exit status 1.
+[2025-12-12 16:56:00] PPO retrain failed or did not complete.
+[2025-12-12 16:56:00] Autofeedback labels count = 6; threshold = 20
+[2025-12-12 16:56:05] PPO feedback count = 7; threshold = 5
+[2025-12-12 16:56:05] Triggering PPO retrain (auto)
+[2025-12-12 16:56:05] Starting PPO retrain subprocess: python rl_train.py --data autofeedback --steps 200000 --save rl_agent.zip --checkpoint-dir checkpoints --checkpoint-freq 20000
+[2025-12-12 16:56:05] PPO retrain failed: Command '['python', 'rl_train.py', '--data', 'autofeedback', '--steps', '200000', '--save', 'rl_agent.zip', '--checkpoint-dir', 'checkpoints', '--checkpoint-freq', '20000']' returned non-zero exit status 1.
+[2025-12-12 16:56:05] PPO retrain failed or did not complete.
+[2025-12-12 16:56:05] Autofeedback labels count = 6; threshold = 20

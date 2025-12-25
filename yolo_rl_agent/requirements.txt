@@ -1,0 +1,9 @@
+ultralytics
+streamlit
+pillow
+opencv-python
+numpy
+stable-baselines3
+gymnasium==0.28.1
+torch                # or torch>=1.12 (match your CUDA)
+opencv-python

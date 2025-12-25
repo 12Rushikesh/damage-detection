@@ -1,0 +1,9 @@
+[2025-12-12 17:19:18] loaded YOLO from models\best.pt
+[2025-12-12 17:19:18] loaded PPO from rl_agent.zip
+[2025-12-12 17:19:18] HybridAutoAgent started
+[2025-12-12 17:19:18] TrainerWorker started
+[2025-12-12 17:19:18] scheduling daily FULL YOLO retrain job
+[2025-12-12 17:19:19] Starting FULL YOLO train (epochs=12) on data autofeedback\data.yaml
+[2025-12-12 17:21:48] backed up YOLO to models\backup\best_full_1765540308.pt
+[2025-12-12 17:21:48] full YOLO new best copied to models/best.pt
+[2025-12-12 17:21:48] loaded YOLO from models\best.pt

@@ -1,0 +1,51 @@
+{
+  "image": "D:\\Rushikesh\\project\\Dam\\yolo_rl_agent\\autofeedback\\images\\.trashed-1739447574-IMG20250114172247.jpg",
+  "user": "streamlit",
+  "corrected": [
+    {
+      "bbox": [
+        126,
+        587,
+        160,
+        643
+      ],
+      "class": 0
+    },
+    {
+      "bbox": [
+        83,
+        705,
+        108,
+        726
+      ],
+      "class": 0
+    },
+    {
+      "bbox": [
+        241,
+        189,
+        258,
+        475
+      ],
+      "class": 2
+    },
+    {
+      "bbox": [
+        230,
+        479,
+        251,
+        638
+      ],
+      "class": 2
+    },
+    {
+      "bbox": [
+        219,
+        643,
+        243,
+        790
+      ],
+      "class": 2
+    }
+  ]
+}

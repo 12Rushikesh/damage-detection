@@ -1,0 +1,60 @@
+{
+  "image": "D:\\Rushikesh\\project\\Dam\\yolo_rl_agent\\autofeedback\\images\\.trashed-1739447574-IMG20250114172247.jpg",
+  "user": "streamlit",
+  "corrected": [
+    {
+      "bbox": [
+        377,
+        564,
+        406,
+        589
+      ],
+      "class": 0
+    },
+    {
+      "bbox": [
+        326,
+        569,
+        360,
+        592
+      ],
+      "class": 0
+    },
+    {
+      "bbox": [
+        278,
+        564,
+        310,
+        593
+      ],
+      "class": 0
+    },
+    {
+      "bbox": [
+        239,
+        569,
+        265,
+        593
+      ],
+      "class": 0
+    },
+    {
+      "bbox": [
+        188,
+        573,
+        229,
+        597
+      ],
+      "class": 0
+    },
+    {
+      "bbox": [
+        501,
+        1,
+        558,
+        605
+      ],
+      "class": 2
+    }
+  ]
+}

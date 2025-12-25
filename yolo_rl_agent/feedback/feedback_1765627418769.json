@@ -1,0 +1,24 @@
+{
+  "image": "D:\\Rushikesh\\project\\Dam\\yolo_rl_agent\\autofeedback\\images\\IMG20241201042000.jpg",
+  "user": "streamlit",
+  "corrected": [
+    {
+      "bbox": [
+        755,
+        178,
+        772,
+        305
+      ],
+      "class": 2
+    },
+    {
+      "bbox": [
+        842,
+        433,
+        874,
+        621
+      ],
+      "class": 2
+    }
+  ]
+}

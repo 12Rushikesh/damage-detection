@@ -1,0 +1,161 @@
+
+[2025-12-15 15:14:38] Processing IMG20241201174049.jpgt
+[2025-12-12 17:47:16] Hybrid agent started. Watching incoming/
+[2025-12-12 19:10:22] Loaded YOLO weights: models\best.pt
+[2025-12-12 19:10:22] Hybrid agent started. Watching incoming/
+[2025-12-13 10:20:34] Loaded YOLO weights: models\best.pt
+[2025-12-13 10:20:34] Hybrid agent started. Watching incoming/
+[2025-12-13 10:21:27] Loaded YOLO weights: models\best.pt
+[2025-12-13 10:21:27] Hybrid agent started. Watching incoming/
+[2025-12-13 10:30:15] Loaded YOLO weights: models\best.pt
+[2025-12-13 10:30:15] Hybrid agent started. Watching incoming/
+[2025-12-13 10:32:53] Loaded YOLO weights: models\best.pt
+[2025-12-13 10:32:53] Hybrid agent started. Watching incoming/
+[2025-12-13 10:44:27] Loaded YOLO weights: models\best.pt
+[2025-12-13 10:44:27] Hybrid agent started. Watching incoming/
+[2025-12-13 10:46:47] Processing 9711739b7b2b40cf9daf904c1e1fe437.jpg
+[2025-12-13 10:46:55] YOLO -> 0 boxes
+[2025-12-13 10:46:55] Qwen supervision failed: Qwen request failed: 500 Server Error: Internal Server Error for url: http://127.0.0.1:8080/v1/chat/completions
+[2025-12-13 10:46:55] No Qwen boxes => moved to feedback: feedback\9711739b7b2b40cf9daf904c1e1fe437.jpg
+[2025-12-13 10:47:52] Processing 6d2349d227284ac69bd6889bda356640.jpg
+[2025-12-13 10:47:52] YOLO -> 0 boxes
+[2025-12-13 10:47:52] Qwen supervision failed: Qwen request failed: 500 Server Error: Internal Server Error for url: http://127.0.0.1:8080/v1/chat/completions
+[2025-12-13 10:47:52] No Qwen boxes => moved to feedback: feedback\6d2349d227284ac69bd6889bda356640.jpg
+[2025-12-13 10:48:24] Processing f980862780e7447397cc39a022bc8576.jpg
+[2025-12-13 10:48:25] YOLO -> 0 boxes
+[2025-12-13 10:48:25] Qwen supervision failed: Qwen request failed: 500 Server Error: Internal Server Error for url: http://127.0.0.1:8080/v1/chat/completions
+[2025-12-13 10:48:25] No Qwen boxes => moved to feedback: feedback\f980862780e7447397cc39a022bc8576.jpg
+[2025-12-13 10:48:29] Processing 2a78988d7d5044379a4112ca319ebbcc.jpg
+[2025-12-13 10:48:29] YOLO -> 0 boxes
+[2025-12-13 10:48:29] Qwen supervision failed: Qwen request failed: 500 Server Error: Internal Server Error for url: http://127.0.0.1:8080/v1/chat/completions
+[2025-12-13 10:48:29] No Qwen boxes => moved to feedback: feedback\2a78988d7d5044379a4112ca319ebbcc.jpg
+[2025-12-13 10:48:29] Processing 91065b75a51e4e10b09722b9bec2998f.jpg
+[2025-12-13 10:48:29] YOLO -> 0 boxes
+[2025-12-13 10:48:29] Qwen supervision failed: Qwen request failed: 500 Server Error: Internal Server Error for url: http://127.0.0.1:8080/v1/chat/completions
+[2025-12-13 10:48:29] No Qwen boxes => moved to feedback: feedback\91065b75a51e4e10b09722b9bec2998f.jpg
+[2025-12-13 10:48:33] Processing 216783bba90941aab734ad9a386046eb.jpg
+[2025-12-13 10:48:33] YOLO -> 0 boxes
+[2025-12-13 10:48:33] Qwen supervision failed: Qwen request failed: 500 Server Error: Internal Server Error for url: http://127.0.0.1:8080/v1/chat/completions
+[2025-12-13 10:48:33] No Qwen boxes => moved to feedback: feedback\216783bba90941aab734ad9a386046eb.jpg
+[2025-12-13 10:48:33] Processing 57050ea491564fd8ae89002e995610a3.jpg
+[2025-12-13 10:48:34] YOLO -> 0 boxes
+[2025-12-13 10:48:34] Qwen supervision failed: Qwen request failed: 500 Server Error: Internal Server Error for url: http://127.0.0.1:8080/v1/chat/completions
+[2025-12-13 10:48:34] No Qwen boxes => moved to feedback: feedback\57050ea491564fd8ae89002e995610a3.jpg
+[2025-12-13 10:49:42] Processing 1effd48d0bf84ebfba994e1c545b8456.jpg
+[2025-12-13 10:49:44] YOLO -> 2 boxes
+[2025-12-13 10:49:44] Qwen supervision failed: Qwen request failed: 500 Server Error: Internal Server Error for url: http://127.0.0.1:8080/v1/chat/completions
+[2025-12-13 10:49:44] Saved auto-label autofeedback\images\1effd48d0bf84ebfba994e1c545b8456.jpg & autofeedback\labels\1effd48d0bf84ebfba994e1c545b8456.txt
+[2025-12-13 10:49:44] Spawning PPO retrain thread
+[2025-12-13 10:49:44] Starting PPO background retrain using rl_train.py
+[2025-12-13 10:49:44] PPO retrain exited with code 1
+[2025-12-13 10:50:12] Processing d74e127c54cb4f92a7e9653735ee3881.jpg
+[2025-12-13 10:50:12] YOLO -> 2 boxes
+[2025-12-13 10:50:12] Qwen supervision failed: Qwen request failed: 500 Server Error: Internal Server Error for url: http://127.0.0.1:8080/v1/chat/completions
+[2025-12-13 10:50:12] Saved auto-label autofeedback\images\d74e127c54cb4f92a7e9653735ee3881.jpg & autofeedback\labels\d74e127c54cb4f92a7e9653735ee3881.txt
+[2025-12-13 10:50:12] Spawning PPO retrain thread
+[2025-12-13 10:50:12] Starting PPO background retrain using rl_train.py
+[2025-12-13 10:50:13] PPO retrain exited with code 1
+[2025-12-13 10:50:20] Processing c4ad704a485a4d24b8dc0238a626cbf6.jpg
+[2025-12-13 10:50:20] YOLO -> 2 boxes
+[2025-12-13 10:50:21] Qwen supervision failed: Qwen request failed: 500 Server Error: Internal Server Error for url: http://127.0.0.1:8080/v1/chat/completions
+[2025-12-13 10:50:21] Saved auto-label autofeedback\images\c4ad704a485a4d24b8dc0238a626cbf6.jpg & autofeedback\labels\c4ad704a485a4d24b8dc0238a626cbf6.txt
+[2025-12-13 10:50:21] Spawning PPO retrain thread
+[2025-12-13 10:50:21] Starting PPO background retrain using rl_train.py
+[2025-12-13 10:50:21] PPO retrain exited with code 1
+[2025-12-13 10:50:25] Processing b7e1e06d47444d128525122ffec824f7.jpg
+[2025-12-13 10:50:25] YOLO -> 2 boxes
+[2025-12-13 10:50:25] Qwen supervision failed: Qwen request failed: 500 Server Error: Internal Server Error for url: http://127.0.0.1:8080/v1/chat/completions
+[2025-12-13 10:50:25] Saved auto-label autofeedback\images\b7e1e06d47444d128525122ffec824f7.jpg & autofeedback\labels\b7e1e06d47444d128525122ffec824f7.txt
+[2025-12-13 10:50:25] Spawning PPO retrain thread
+[2025-12-13 10:50:25] Starting PPO background retrain using rl_train.py
+[2025-12-13 10:50:25] PPO retrain exited with code 1
+[2025-12-13 10:50:33] Processing 56d3ba0fc42640b5860a1ae2fe834cb4.jpg
+[2025-12-13 10:50:33] YOLO -> 2 boxes
+[2025-12-13 10:50:33] Qwen supervision failed: Qwen request failed: 500 Server Error: Internal Server Error for url: http://127.0.0.1:8080/v1/chat/completions
+[2025-12-13 10:50:33] Saved auto-label autofeedback\images\56d3ba0fc42640b5860a1ae2fe834cb4.jpg & autofeedback\labels\56d3ba0fc42640b5860a1ae2fe834cb4.txt
+[2025-12-13 10:50:33] Spawning PPO retrain thread
+[2025-12-13 10:50:33] Starting PPO background retrain using rl_train.py
+[2025-12-13 10:50:34] PPO retrain exited with code 1
+[2025-12-13 10:50:53] Processing b768d2ba953e46d380ba962e3ecd5e32.jpg
+[2025-12-13 10:50:54] YOLO -> 2 boxes
+[2025-12-13 10:50:54] Qwen supervision failed: Qwen request failed: 500 Server Error: Internal Server Error for url: http://127.0.0.1:8080/v1/chat/completions
+[2025-12-13 10:50:54] Saved auto-label autofeedback\images\b768d2ba953e46d380ba962e3ecd5e32.jpg & autofeedback\labels\b768d2ba953e46d380ba962e3ecd5e32.txt
+[2025-12-13 10:50:54] Spawning PPO retrain thread
+[2025-12-13 10:50:54] Starting PPO background retrain using rl_train.py
+[2025-12-13 10:50:54] PPO retrain exited with code 1
+[2025-12-13 10:53:50] Processing ee9c9d94aae64864a233959df7c68d7f.jpg
+[2025-12-13 10:53:51] YOLO -> 2 boxes
+[2025-12-13 10:53:52] Qwen supervision failed: Qwen request failed: 500 Server Error: Internal Server Error for url: http://127.0.0.1:8080/v1/chat/completions
+[2025-12-13 10:53:52] Saved auto-label autofeedback\images\ee9c9d94aae64864a233959df7c68d7f.jpg & autofeedback\labels\ee9c9d94aae64864a233959df7c68d7f.txt
+[2025-12-13 10:53:52] Spawning PPO retrain thread
+[2025-12-13 10:53:52] Starting PPO background retrain using rl_train.py
+[2025-12-13 10:53:52] PPO retrain exited with code 1
+[2025-12-13 10:55:04] Processing 4a684a779a7f4354ae9de0eec761b1b2.jpg
+[2025-12-13 10:55:05] YOLO -> 2 boxes
+[2025-12-13 10:55:05] Qwen supervision failed: Qwen request failed: 500 Server Error: Internal Server Error for url: http://127.0.0.1:8080/v1/chat/completions
+[2025-12-13 10:55:05] Saved auto-label autofeedback\images\4a684a779a7f4354ae9de0eec761b1b2.jpg & autofeedback\labels\4a684a779a7f4354ae9de0eec761b1b2.txt
+[2025-12-13 10:55:05] Spawning PPO retrain thread
+[2025-12-13 10:55:05] Starting PPO background retrain using rl_train.py
+[2025-12-13 10:55:05] PPO retrain exited with code 1
+[2025-12-13 10:56:37] Processing 9d1d03366a3a44da99039ee3c8c8e7d6.jpg
+[2025-12-13 10:56:38] YOLO -> 2 boxes
+[2025-12-13 10:56:38] Qwen supervision failed: Qwen request failed: 500 Server Error: Internal Server Error for url: http://127.0.0.1:8080/v1/chat/completions
+[2025-12-13 10:56:38] Saved auto-label autofeedback\images\9d1d03366a3a44da99039ee3c8c8e7d6.jpg & autofeedback\labels\9d1d03366a3a44da99039ee3c8c8e7d6.txt
+[2025-12-13 10:56:38] Spawning PPO retrain thread
+[2025-12-13 10:56:38] Starting PPO background retrain using rl_train.py
+[2025-12-13 10:56:38] Starting incremental YOLO retrain (fast epochs)
+[2025-12-13 10:56:38] PPO retrain exited with code 1
+[2025-12-13 10:56:58] Loaded YOLO weights: models\best.pt
+[2025-12-13 10:57:05] Loaded YOLO weights: models\best.pt
+[2025-12-13 10:57:33] Loaded YOLO weights: models\best.pt
+[2025-12-13 10:57:36] Ultralytics not installed; YOLO disabled.
+[2025-12-13 11:06:26] Loaded YOLO weights: models\best.pt
+[2025-12-13 11:06:26] Hybrid agent started. Watching incoming/
+[2025-12-13 11:23:21] Loaded YOLO weights: models\best.pt
+[2025-12-13 11:23:21] Hybrid agent started. Watching incoming/
+[2025-12-13 11:39:23] Processing .trashed-1739447574-IMG20250114172247.jpg
+[2025-12-13 11:39:34] YOLO -> 2 boxes
+[2025-12-13 11:39:37] Qwen supervision failed: Qwen request failed: HTTPConnectionPool(host='127.0.0.1', port=8080): Max retries exceeded with url: /v1/chat/completions (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001D292705EA0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+[2025-12-13 11:39:37] Saved auto-label autofeedback\images\.trashed-1739447574-IMG20250114172247.jpg & autofeedback\labels\.trashed-1739447574-IMG20250114172247.txt
+[2025-12-13 17:28:44] Loaded YOLO weights: models\best.pt
+[2025-12-13 17:28:44] Hybrid agent started. Watching incoming/
+[2025-12-13 17:33:41] Processing IMG20241201042000.jpg
+[2025-12-13 17:33:51] YOLO -> 0 boxes
+[2025-12-13 17:33:53] Qwen supervision failed: Qwen request failed: HTTPConnectionPool(host='127.0.0.1', port=8080): Max retries exceeded with url: /v1/chat/completions (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000027C1D6758D0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+[2025-12-13 17:33:53] No Qwen boxes => moved to feedback: feedback\IMG20241201042000.jpg
+[2025-12-13 17:57:12] Processing IMG20241201150932.jpg
+[2025-12-13 17:57:15] YOLO detect error: CUDA error: out of memory
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+[2025-12-13 17:57:15] YOLO -> 0 boxes
+[2025-12-13 17:57:17] Qwen supervision failed: Qwen request failed: HTTPConnectionPool(host='127.0.0.1', port=8080): Max retries exceeded with url: /v1/chat/completions (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000027C1D674C10>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+[2025-12-13 17:57:17] No Qwen boxes => moved to feedback: feedback\IMG20241201150932.jpg
+[2025-12-15 15:14:25] Loaded YOLO weights: models\best.pt
+[2025-12-15 15:14:25] Hybrid agent started. Watching incoming/
+[2025-12-15 15:14:25] Processing .trashed-1739447574-IMG20250114172247.jpg
+[2025-12-15 15:14:31] YOLO -> 1 boxes
+[2025-12-15 15:14:33] Qwen supervision failed: Qwen request failed: HTTPConnectionPool(host='127.0.0.1', port=8080): Max retries exceeded with url: /v1/chat/completions (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001EF9A931E10>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+[2025-12-15 15:14:33] Saved auto-label autofeedback\images\.trashed-1739447574-IMG20250114172247.jpg & autofeedback\labels\.trashed-1739447574-IMG20250114172247.txt
+[2025-12-15 15:14:33] Spawning PPO retrain thread
+[2025-12-15 15:14:33] Processing IMG20241201063630.jpgusing rl_train.py
+[2025-12-15 15:14:33] PPO retrain exited with code 1
+[2025-12-15 15:14:33] YOLO -> 1 boxes
+[2025-12-15 15:14:35] Qwen supervision failed: Qwen request failed: HTTPConnectionPool(host='127.0.0.1', port=8080): Max retries exceeded with url: /v1/chat/completions (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001EF9A930400>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+[2025-12-15 15:14:36] Saved auto-label autofeedback\images\IMG20241201063630.jpg & autofeedback\labels\IMG20241201063630.txt
+[2025-12-15 15:14:36] Spawning PPO retrain thread
+[2025-12-15 15:14:36] Starting PPO background retrain using rl_train.py
+[2025-12-15 15:14:36] PPO retrain exited with code 1
+[2025-12-15 15:14:36] YOLO -> 1 boxes
+[2025-12-15 15:14:38] Qwen supervision failed: Qwen request failed: HTTPConnectionPool(host='127.0.0.1', port=8080): Max retries exceeded with url: /v1/chat/completions (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001EF9A8FF490>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+[2025-12-15 15:14:38] Saved auto-label autofeedback\images\IMG20241201122856.jpg & autofeedback\labels\IMG20241201122856.txt
+[2025-12-15 15:14:38] Spawning PPO retrain thread
+[2025-12-15 15:14:38] Starting PPO background retrain using rl_train.py
+[2025-12-15 15:14:38] PPO retrain exited with code 1
+[2025-12-15 15:14:38] YOLO -> 2 boxes
+[2025-12-15 15:14:40] Qwen supervision failed: Qwen request failed: HTTPConnectionPool(host='127.0.0.1', port=8080): Max retries exceeded with url: /v1/chat/completions (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001EF9A930BB0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+[2025-12-15 15:14:40] Saved auto-label autofeedback\images\IMG20241201174049.jpg & autofeedback\labels\IMG20241201174049.txt
+[2025-12-15 15:14:40] Spawning PPO retrain thread
+[2025-12-15 15:14:40] Starting PPO background retrain using rl_train.py
+[2025-12-15 15:14:40] PPO retrain exited with code 1

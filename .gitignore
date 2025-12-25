@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Training outputs
+runs/
+
+# Model weights
+*.pt
+*.onnx
+*.h5
+
+# IDE
+.vscode/
+.idea/
+
+# Secrets
+hf_token.txt
